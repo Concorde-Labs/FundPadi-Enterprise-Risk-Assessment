@@ -187,6 +187,4 @@ The assessment integrates qualitative risk scoring, quantitative financial analy
 ## Author
 
 **Concord Ekwonna**  
-Governance, Risk & Compliance (GRC) Analyst
 
-[GitHub Profile](https://github.com/Concorde-Labs)
