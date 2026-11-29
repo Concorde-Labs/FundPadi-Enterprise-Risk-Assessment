@@ -143,19 +143,21 @@ A structured Excel workbook covering:
 - KRI register
 - Risk dashboard
 
-[View Risk Assessment Workbook](./FundPadi_Risk_Assessment_Workbook.xlsx)
+[Enterprise Risk Assessment Workbook](https://github.com/Concorde-Labs/FundPadi-Enterprise-Risk-Assessment/blob/main/FundPadi%20Enterprise%20Risk%20Assessment--Workbook.xlsx)
+
 
 ### 2. Enterprise Risk Assessment Report
 
 A 23-page management report documenting the assessment methodology, findings, financial exposure, recommended controls, residual risk projections and management recommendations.
 
-[View Enterprise Risk Assessment Report](./FundPadi_Enterprise_Risk_Assessment_Report.pdf)
+[Enterprise Risk Assessment Report](https://github.com/Concorde-Labs/FundPadi-Enterprise-Risk-Assessment/blob/main/FUNDPADI%20DIGITAL%20FINANCIAL%20SERVICES%20LTD__FINAL%20REPORT.pdf)
+
 
 ### 3. Management Presentation
 
 A 14-slide executive briefing translating technical risk findings into business impacts, treatment priorities and management decisions.
 
-[View Management Presentation](./FundPadi_Management_Presentation.pdf)
+[Management Presentation](https://github.com/Concorde-Labs/FundPadi-Enterprise-Risk-Assessment/blob/main/FundPadi%20Management%20presentation%20slides.pdf)
 
 ## Skills Demonstrated
 
